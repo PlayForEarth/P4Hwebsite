@@ -283,6 +283,14 @@
   .hero h1{font-size:clamp(1.8rem,8vw,2.4rem);}
   .rec-stat-num{font-size:2.2rem;}
   .platform-embed-wrap iframe{height:360px;}}
+.founder{background:var(--bg2);padding-top:40px;padding-bottom:40px;}
+.founder-strip{display:flex;align-items:center;gap:20px;max-width:900px;text-decoration:none;color:var(--ink-mid);}
+.founder-strip img{width:72px;height:72px;border-radius:50%;object-fit:cover;display:block;border:3px solid var(--bg3);flex-shrink:0;}
+.founder-strip-text{font-size:var(--fs-body);line-height:1.6;}
+.founder-strip-text strong{color:var(--ink);font-weight:600;}
+.founder-strip-cta{font-weight:600;color:var(--accent-text);white-space:nowrap;}
+.founder-strip:hover .founder-strip-cta{text-decoration:underline;}
+@media(max-width:700px){.founder-strip{flex-wrap:wrap;gap:14px;}.founder-strip img{width:56px;height:56px;}}
 </style>
 </head>
 <body>
@@ -292,7 +300,7 @@
   <ul class="nav-links">
     <li><a href="#whystop">Why Patients Stop</a></li>
     <li><a href="#how">How It Works</a></li>
-    <li><a href="#outcomes">Outcomes</a></li>
+    <li><a href="#outcomes">What we measure</a></li>
     <li><a href="#usecases">Therapeutic Areas</a></li>
     <li><a href="#pilot">Pricing</a></li>
     <li><a href="/insight-series">Insight Series</a></li>
@@ -306,7 +314,7 @@
 <nav class="mobile-menu" id="mobileMenu">
   <a href="#whystop" class="mobile-menu-link">Why Patients Stop <span class="arrow">&rarr;</span></a>
   <a href="#how" class="mobile-menu-link">How It Works <span class="arrow">&rarr;</span></a>
-  <a href="#outcomes" class="mobile-menu-link">Outcomes <span class="arrow">&rarr;</span></a>
+  <a href="#outcomes" class="mobile-menu-link">What we measure <span class="arrow">&rarr;</span></a>
   <a href="#usecases" class="mobile-menu-link">Therapeutic Areas <span class="arrow">&rarr;</span></a>
   <a href="#trust" class="mobile-menu-link">Compliance <span class="arrow">&rarr;</span></a>
   <a href="#pilot" class="mobile-menu-link">Pricing <span class="arrow">&rarr;</span></a>
@@ -330,7 +338,7 @@
       </h1>
 
       <p class="hero-sub">Every dose confirmed, every outcome measured.</p>
-      <p class="hero-lines">Verified patient support for long-term treatment. Asthma, diabetes, sickle cell, epilepsy.</p>
+      <p class="hero-lines">Patients log each dose with a photo on their own phone. You get adherence data you can trust. Sickle cell, diabetes, asthma, epilepsy.</p>
 
       <div class="hero-actions">
         <a href="/contact" class="btn-primary btn-large">Book a 20-min demo</a>
@@ -510,6 +518,19 @@
   </div>
 </section>
 
+<section id="founder" class="founder">
+  <div class="section-inner">
+    <a href="/about" class="founder-strip">
+      <picture>
+        <source srcset="/founder.webp" type="image/webp">
+        <img src="/founder.jpg" alt="Clément Chabot" width="72" height="72" loading="lazy">
+      </picture>
+      <span class="founder-strip-text"><strong>Built in Nairobi by Clément Chabot, PharmD.</strong> Pharmacist, ran a 20-site pharmacy chain, 11 years of regulated medical content.</span>
+      <span class="founder-strip-cta">About us &rarr;</span>
+    </a>
+  </div>
+</section>
+
 <section id="pilot">
   <div class="section-inner">
     <div class="section-eyebrow">Pricing</div>
@@ -546,7 +567,7 @@
         </ul>
         <a href="/contact" class="price-btn pbf">Book a demo &rarr;</a>
       </div>
-      <div class="price-card option">
+      <div class="price-card option" id="takeback">
         <div class="price-tier">Option &middot; Device take-back</div>
         <div class="price-main">$4<span class="price-per"> per inhaler or pen returned</span></div>
         <div class="price-setup">Often funded from a sustainability budget.</div>
@@ -604,7 +625,7 @@
       <a href="/" class="footer-logo">Play4<span>Health</span></a>
       <p class="footer-tagline">The verified patient support platform for out-of-pocket markets.</p>
       <div class="footer-social">
-        <a href="https://www.linkedin.com/company/playforearth" target="_blank" rel="noopener" class="social-btn">in</a>
+        <a href="https://www.linkedin.com/in/clementchabot/" target="_blank" rel="noopener" class="social-btn" aria-label="Clément Chabot on LinkedIn">in</a>
         <a href="mailto:clement@play4health.org" class="social-btn">&#9993;</a>
       </div>
     </div>
@@ -613,9 +634,9 @@
       <ul>
         <li><a href="#whystop">Why Patients Stop</a></li>
         <li><a href="#how">How It Works</a></li>
-        <li><a href="#outcomes">Outcomes</a></li>
+        <li><a href="#outcomes">What we measure</a></li>
         <li><a href="/demo">Sample Dashboard</a></li>
-        <li><a href="#usecases">Device Take-back</a></li>
+        <li><a href="#takeback">Device Take-back</a></li>
         <li><a href="#pilot">Pricing</a></li>
         <li><a href="/insight-series">Insight Series</a></li>
         <li><a href="/health-impact-snapshot">Health Impact Snapshot</a></li>
@@ -639,6 +660,7 @@
         <li><a href="#references">References</a></li>
         <li><a href="https://www.playforearth.org">Play for Earth</a></li>
         <li><a href="/faq">FAQ</a></li>
+        <li><a href="/about">About us</a></li>
         <li><a href="/contact">Contact</a></li>
         <li><a href="/terms">Terms</a></li>
         <li><a href="/privacy">Privacy</a></li>
@@ -646,7 +668,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <span class="footer-copy">&copy; 2026 Play4Health / Play for Earth. All rights reserved.</span>
+    <span class="footer-copy">&copy; 2026 Play4Health. Nairobi, Kenya.</span>
     <div class="footer-legal"><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/privacy#cookies" class="cookie-settings">Cookie settings</a></div>
   </div>
 </footer>
