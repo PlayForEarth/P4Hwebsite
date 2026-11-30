@@ -283,14 +283,14 @@
   .hero h1{font-size:clamp(1.8rem,8vw,2.4rem);}
   .rec-stat-num{font-size:2.2rem;}
   .platform-embed-wrap iframe{height:360px;}}
-.founder{background:var(--bg2);}
-.founder-row{display:flex;align-items:center;gap:40px;max-width:900px;}
-.founder-photo img{width:160px;height:160px;border-radius:50%;object-fit:cover;display:block;border:4px solid var(--bg3);box-shadow:0 8px 24px rgba(31,22,17,0.08);}
-.founder-name{font-size:1.35rem;font-weight:600;color:var(--ink);margin-bottom:4px;}
-.founder-role{font-size:var(--fs-small);color:var(--accent-text);font-weight:600;margin-bottom:14px;}
-.founder-bio{font-size:var(--fs-body);color:var(--ink-mid);line-height:1.7;margin-bottom:16px;}
-.founder-links{display:flex;gap:20px;flex-wrap:wrap;}
-@media(max-width:700px){.founder-row{flex-direction:column;align-items:flex-start;gap:20px;}.founder-photo img{width:120px;height:120px;}}
+.founder{background:var(--bg2);padding-top:40px;padding-bottom:40px;}
+.founder-strip{display:flex;align-items:center;gap:20px;max-width:900px;text-decoration:none;color:var(--ink-mid);}
+.founder-strip img{width:72px;height:72px;border-radius:50%;object-fit:cover;display:block;border:3px solid var(--bg3);flex-shrink:0;}
+.founder-strip-text{font-size:var(--fs-body);line-height:1.6;}
+.founder-strip-text strong{color:var(--ink);font-weight:600;}
+.founder-strip-cta{font-weight:600;color:var(--accent-text);white-space:nowrap;}
+.founder-strip:hover .founder-strip-cta{text-decoration:underline;}
+@media(max-width:700px){.founder-strip{flex-wrap:wrap;gap:14px;}.founder-strip img{width:56px;height:56px;}}
 </style>
 </head>
 <body>
@@ -520,22 +520,14 @@
 
 <section id="founder" class="founder">
   <div class="section-inner">
-    <div class="section-eyebrow">Who's behind this</div>
-    <div class="founder-row">
-      <picture class="founder-photo">
+    <a href="/about" class="founder-strip">
+      <picture>
         <source srcset="/founder.webp" type="image/webp">
-        <img src="/founder.jpg" alt="Clément Chabot" width="160" height="160" loading="lazy">
+        <img src="/founder.jpg" alt="Clément Chabot" width="72" height="72" loading="lazy">
       </picture>
-      <div>
-        <div class="founder-name">Clément Chabot, PharmD</div>
-        <div class="founder-role">Founder, Play4Health &middot; Nairobi, Kenya</div>
-        <p class="founder-bio">Pharmacist (PharmD, University of Strasbourg). Ran UCARE Pharmacy, a 20-site pharmacy chain in Cambodia. 11 years writing regulated medical content for prescription medicines with a French healthcare agency. Previously served hospital and NGO portfolios at IDA Foundation. Based in Nairobi.</p>
-        <div class="founder-links">
-          <a href="mailto:clement@play4health.org" class="btn-ghost">Email me <span class="arr">&rarr;</span></a>
-          <a href="https://www.linkedin.com/in/clementchabot/" target="_blank" rel="noopener" class="btn-ghost">LinkedIn <span class="arr">&rarr;</span></a>
-        </div>
-      </div>
-    </div>
+      <span class="founder-strip-text"><strong>Built in Nairobi by Clément Chabot, PharmD.</strong> Pharmacist, ran a 20-site pharmacy chain, 11 years of regulated medical content.</span>
+      <span class="founder-strip-cta">About us &rarr;</span>
+    </a>
   </div>
 </section>
 
@@ -668,6 +660,7 @@
         <li><a href="#references">References</a></li>
         <li><a href="https://www.playforearth.org">Play for Earth</a></li>
         <li><a href="/faq">FAQ</a></li>
+        <li><a href="/about">About us</a></li>
         <li><a href="/contact">Contact</a></li>
         <li><a href="/terms">Terms</a></li>
         <li><a href="/privacy">Privacy</a></li>
