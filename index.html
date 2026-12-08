@@ -6,19 +6,20 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>Play4Health - Patients stay on treatment. Sponsors see it.</title>
-<meta name="description" content="For patients who pay out of pocket, Play4Health makes chronic treatment visible between clinic visits: each dose confirmed from the patient's phone, each refill on track. Asthma, diabetes and cardiometabolic, sickle cell, epilepsy. A web link, nothing to install, works offline.">
-<meta property="og:title" content="Play4Health – Patients stay on treatment. Sponsors see it.">
-<meta property="og:description" content="Each dose confirmed from the patient's phone. Each refill on track. Built for markets where patients pay out of pocket.">
+<title>Play4Health | The continuity layer for chronic care</title>
+<meta name="description" content="Play4Health helps pharma programs, foundations and care networks find patients, keep them on treatment, and prove it. Hypertension, diabetes, sickle cell, asthma.">
+<meta property="og:title" content="Play4Health | The continuity layer for chronic care">
+<meta property="og:description" content="Play4Health helps pharma programs, foundations and care networks find patients, keep them on treatment, and prove it. Hypertension, diabetes, sickle cell, asthma.">
 <meta property="og:image" content="https://www.play4health.org/og-image.png">
 <meta property="og:url" content="https://www.play4health.org/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Play4Health | The continuity layer for chronic care">
 <link rel="canonical" href="https://www.play4health.org/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Play4Health", "url": "https://www.play4health.org/", "logo": "https://www.play4health.org/logo-p4h.png", "description": "Verified patient support for long-term treatment. Patients confirm doses on their own phone; programme sponsors see persistence and outcomes. Asthma, diabetes, sickle cell disease, epilepsy.", "slogan": "Patients stay on treatment. Sponsors see it.", "email": "clement@play4health.org", "founder": {"@type": "Person", "name": "Clément Chabot", "honorificSuffix": "PharmD", "jobTitle": "Founder"}, "sameAs": ["https://www.linkedin.com/company/playforearth"], "parentOrganization": {"@type": "Organization", "name": "Play for Earth", "url": "https://www.playforearth.org"}, "award": "ERIA HITS4KIDS Finalist 2025", "knowsAbout": ["patient support programmes", "treatment persistence", "real-world evidence", "sickle cell disease", "asthma", "diabetes", "epilepsy"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Play4Health", "url": "https://www.play4health.org/", "logo": "https://www.play4health.org/logo-p4h.png", "description": "Play4Health helps pharma programs, foundations and care networks find patients, keep them on treatment, and prove it. Hypertension, diabetes, sickle cell, asthma.", "slogan": "The continuity layer for chronic care.", "email": "clement@play4health.org", "founder": {"@type": "Person", "name": "Clément Chabot", "honorificSuffix": "PharmD", "jobTitle": "Founder"}, "sameAs": ["https://www.linkedin.com/company/playforearth"], "parentOrganization": {"@type": "Organization", "name": "Play for Earth", "url": "https://www.playforearth.org"}, "award": "ERIA HITS4KIDS Finalist 2025", "knowsAbout": ["patient support programmes", "treatment persistence", "real-world evidence", "sickle cell disease", "asthma", "diabetes", "epilepsy"]}</script>
 <style>
 @keyframes blobFloat{0%,100%{transform:translateY(0) scale(1);}50%{transform:translateY(-18px) scale(1.04);}}
 
@@ -114,6 +115,7 @@
 /* ===== MOTIVATION / OUTCOMES / PRESCRIBERS / TRUST (shared card grid) ===== */
 #outcomes{background:white;border-top:1px solid var(--border);}
 #trust{background:white;border-top:1px solid var(--border);}
+#who{background:var(--bg2);border-top:1px solid var(--border);}
 .out-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:52px;}
 .out-grid.four{grid-template-columns:repeat(4,1fr);}
 .out-grid.five{grid-template-columns:repeat(5,1fr);gap:14px;}
@@ -300,7 +302,7 @@
   <ul class="nav-links">
     <li><a href="#whystop">Why Patients Stop</a></li>
     <li><a href="#how">How It Works</a></li>
-    <li><a href="#outcomes">What we measure</a></li>
+    <li><a href="#outcomes">What we do</a></li>
     <li><a href="#usecases">Therapeutic Areas</a></li>
     <li><a href="#pilot">Pricing</a></li>
     <li><a href="/insight-series">Insight Series</a></li>
@@ -314,7 +316,7 @@
 <nav class="mobile-menu" id="mobileMenu">
   <a href="#whystop" class="mobile-menu-link">Why Patients Stop <span class="arrow">&rarr;</span></a>
   <a href="#how" class="mobile-menu-link">How It Works <span class="arrow">&rarr;</span></a>
-  <a href="#outcomes" class="mobile-menu-link">What we measure <span class="arrow">&rarr;</span></a>
+  <a href="#outcomes" class="mobile-menu-link">What we do <span class="arrow">&rarr;</span></a>
   <a href="#usecases" class="mobile-menu-link">Therapeutic Areas <span class="arrow">&rarr;</span></a>
   <a href="#trust" class="mobile-menu-link">Compliance <span class="arrow">&rarr;</span></a>
   <a href="#pilot" class="mobile-menu-link">Pricing <span class="arrow">&rarr;</span></a>
@@ -333,15 +335,15 @@
     <div class="hero-copy">
 
       <h1>
-        Patients stay on treatment.<br>
-        <em>Sponsors see it.</em>
+        The continuity layer<br>
+        <em>for chronic care.</em>
       </h1>
 
-      <p class="hero-sub">Every dose confirmed, every outcome measured.</p>
-      <p class="hero-lines">Patients log each dose with a photo on their own phone. You get adherence data you can trust. Sickle cell, diabetes, asthma, epilepsy.</p>
+      <p class="hero-sub">Patients found, kept on treatment, and proven.</p>
+      <p class="hero-lines">For pharma programs, foundations, and the clinic and pharmacy networks that deliver care. Hypertension, diabetes, sickle cell, asthma.</p>
 
       <div class="hero-actions">
-        <a href="/contact" class="btn-primary btn-large">Book a 20-min demo</a>
+        <a href="mailto:clement@play4health.org" class="btn-primary btn-large">Talk to us</a>
         <a href="#how" class="btn-ghost">See how it works <span class="arr">&rarr;</span></a>
       </div>
       <p class="hero-cred">ERIA HITS4KIDS finalist &middot; 2025</p>
@@ -386,47 +388,89 @@
   </div>
 </section>
 
-<section id="how">
+<section id="outcomes">
   <div class="section-inner">
-    <div class="section-eyebrow">How it works</div>
-    <h2 class="section-title">From the patient&rsquo;s phone.<br><em>To your report.</em></h2>
-    <p class="section-sub">Patients take part directly. A web link, nothing to install, works offline. No hardware, no clinic visit.</p>
-    <div class="how-visual"><img src="/app-screens.webp" alt="Play4Health patient app: streak, today's doses, breathing journey and family guides" width="2070" height="1221" loading="lazy"></div>
-    <div class="how-steps">
-      <div class="hw-step">
-        <div class="hw-step-header"><div class="hw-num">01</div><h4>Patient takes a photo</h4></div>
-        <p>Dose confirmed from a web link on the phone. Works offline.</p>
+    <div class="section-eyebrow">What we do</div>
+    <h2 class="section-title">Grow. Keep. <em>Prove.</em></h2>
+    <div class="out-grid">
+      <div class="out-card">
+        <h3>Grow</h3>
+        <ul class="stand-list">
+          <li>Patients invite their family to get screened</li>
+          <li>More people diagnosed early, through your clinics</li>
+        </ul>
       </div>
-      <div class="hw-step">
-        <div class="hw-step-header"><div class="hw-num">02</div><h4>Each dose is logged</h4></div>
-        <p>Time-stamped with its photo. A missed dose asks why, in one tap.</p>
+      <div class="out-card">
+        <h3>Keep</h3>
+        <ul class="stand-list">
+          <li>A daily dose photo on the patient&rsquo;s own phone</li>
+          <li>A call when someone goes quiet</li>
+          <li>The reason behind every missed dose: cost, stock-out, side effect</li>
+        </ul>
       </div>
-      <div class="hw-step">
-        <div class="hw-step-header"><div class="hw-num">03</div><h4>Support at the right moment</h4></div>
-        <p>The right answer when symptoms change, and progress that keeps the routine going.</p>
-      </div>
-      <div class="hw-step">
-        <div class="hw-step-header"><div class="hw-num">04</div><h4>Data flows to your dashboard</h4></div>
-        <p>Live and export-ready for PSP and medical affairs reporting.</p>
+      <div class="out-card">
+        <h3>Prove</h3>
+        <ul class="stand-list">
+          <li>Verified patient-months, by site and country</li>
+          <li>Early warning when a site runs short</li>
+          <li>Clinical markers next to doses taken</li>
+        </ul>
       </div>
     </div>
-
   </div>
 </section>
 
-<section id="outcomes">
+<section id="who">
   <div class="section-inner">
-    <div class="section-eyebrow">What sponsors see</div>
-    <h2 class="section-title">5 outcomes.<br><em>1 verified record.</em></h2>
-    <p class="section-sub">Each one built on doses patients confirmed, not doses they declared.</p>
-    <div class="out-grid five">
-      <div class="out-card"><div class="out-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 12 7 12 10 5 14 19 17 12 21 12"/></svg></div><h3>Clinical response</h3><p>Tell &ldquo;not taken&rdquo; from &ldquo;not working&rdquo;. Clinical markers read against verified doses.</p></div>
-      <div class="out-card"><div class="out-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.8V16h5v-.3c0-.7.4-1.4 1-1.8A6 6 0 0 0 12 3z"/></svg></div><h3>Patient capacity</h3><p>Patients who understand their treatment, and why every dose counts.</p></div>
-      <div class="out-card"><div class="out-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.3-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M19 8v6"/><path d="M16 11h6"/></svg></div><h3>Patient recruitment</h3><p>Families screened, more patients diagnosed and brought into care.</p></div>
-      <div class="out-card"><div class="out-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></div><h3>ROI</h3><p>Patients who stay on treatment longer pay for the programme.</p></div>
-      <div class="out-card"><div class="out-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div><h3>Local evidence</h3><p>Country-by-country data for prescribers and payers.</p></div>
+    <div class="section-eyebrow">Who it&rsquo;s for</div>
+    <h2 class="section-title">A clear win for <em>everyone in the chain</em></h2>
+    <div class="out-grid four">
+      <div class="out-card">
+        <h3>Patients</h3>
+        <ul class="stand-list">
+          <li>See how they are doing, never run out</li>
+          <li>Someone has their back, and their doctor sees it</li>
+        </ul>
+      </div>
+      <div class="out-card">
+        <h3>Clinic and pharmacy networks</h3>
+        <ul class="stand-list">
+          <li>Patients who go quiet, called for you</li>
+          <li>A one-page summary before each visit</li>
+          <li>Your patients stay yours and come back for refills</li>
+        </ul>
+      </div>
+      <div class="out-card">
+        <h3>Pharma access and brand teams</h3>
+        <ul class="stand-list">
+          <li>See which patients continue after the box leaves the pharmacy</li>
+          <li>Local evidence for doctors and payers</li>
+        </ul>
+      </div>
+      <div class="out-card">
+        <h3>Foundations and funders</h3>
+        <ul class="stand-list">
+          <li>Count patients reached, not boxes shipped</li>
+          <li>A report ready for your donors</li>
+        </ul>
+      </div>
     </div>
-    <div class="out-cta"><a href="/contact" class="btn-primary">Book a demo</a> <a href="/demo" class="btn-ghost" target="_blank">See a sample sponsor dashboard <span class="arr">&rarr;</span></a></div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="section-inner">
+    <div class="section-eyebrow">How it works</div>
+    <h2 class="section-title">Live in <em>weeks</em></h2>
+    <div class="stand-box pilot-box">
+      <ul class="stand-list">
+        <li>A clinic, pharmacy or patient group gives the patient a program code</li>
+        <li>Nothing to download. Works offline.</li>
+        <li>No hospital system integration</li>
+      </ul>
+    </div>
+    <div class="how-visual"><img src="/app-screens.webp" alt="Play4Health patient app: streak, today's doses, breathing journey and family guides" width="2070" height="1221" loading="lazy"></div>
+    <div class="out-cta"><a href="/demo" class="btn-ghost" target="_blank">See a sample sponsor dashboard <span class="arr">&rarr;</span></a></div>
   </div>
 </section>
 
@@ -634,7 +678,7 @@
       <ul>
         <li><a href="#whystop">Why Patients Stop</a></li>
         <li><a href="#how">How It Works</a></li>
-        <li><a href="#outcomes">What we measure</a></li>
+        <li><a href="#outcomes">What we do</a></li>
         <li><a href="/demo">Sample Dashboard</a></li>
         <li><a href="#takeback">Device Take-back</a></li>
         <li><a href="#pilot">Pricing</a></li>
